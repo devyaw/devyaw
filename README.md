@@ -15,6 +15,7 @@ I write about systems design and engineering tradeoffs at kofi.dev.
 ## Stack
 
 Node and express for backend services. TypeScript on the edges.
+React, Nextjs , Vue and Nuxt for the frontend.
 Kubernetes, Docker, and AWS for infrastructure.
 
 ## Right Now
